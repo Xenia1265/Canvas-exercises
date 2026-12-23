@@ -15,7 +15,7 @@ if (fs.existsSync(demosDir)) {
 }
 
 export default defineConfig({
-  base: './',
+  base: '/Canvas-exercises/',
   build: {
     rollupOptions: {
       input: {
