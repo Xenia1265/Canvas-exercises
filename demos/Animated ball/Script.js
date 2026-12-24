@@ -9,7 +9,7 @@ const ball = {
     radius: 15,
     velocityX: 4,
     velocityY: 3,
-    color: "yellow"
+    colour: "yellow"
 };
 
 const box = {
@@ -29,7 +29,7 @@ function animate() {
 
     ctx.beginPath();
     ctx.arc(ball.x, ball.y, ball.radius, 0, Math.PI * 2);
-    ctx.fillStyle = ball.color;
+    ctx.fillStyle = ball.colour;
     ctx.fill();
     ctx.closePath();
     ball.x += ball.velocityX;
